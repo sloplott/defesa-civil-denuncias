@@ -25,15 +25,15 @@ Feito com HTML, CSS, JavaScript e Bootstrap 5.
 
 ## Como abrir
 
-Baixe o repositório e abra `index.html` no navegador. É preciso internet, porque o Bootstrap e o ScrollReveal vêm de CDN.
+Baixe o repositório e abra `index.html` no navegador. É preciso internet, porque o Bootstrap e os ícones vêm de CDN.
 
 ## Estrutura
 
 ```text
 index.html, sobre.html, solicitacao.html
-css/      estilos de cada página
-js/       animações de entrada
-images/   banner, logo e ícones
+css/      estilo do site
+js/       formulário em etapas e entrada das seções
+images/   banner e logo
 fonts/    Montserrat
 docs/     telas usadas neste README
 ```
